@@ -1,0 +1,10 @@
+newmtl Bulb
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 1.000000 1.000000 1.000000
+Ns 250.000000
+d 1.000000
+illum 1
+map_Kd Lightbulb_BaseColor.png
+map_Ke Lightbulb_Emission.png
